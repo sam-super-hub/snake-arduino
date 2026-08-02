@@ -1,3 +1,7 @@
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
+
+# Fichiers locaux, non publies sur GitHub
+_originaux/
+PUBLIER-SUR-GITHUB.md
